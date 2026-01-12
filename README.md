@@ -141,7 +141,9 @@ Risk-Aware Similarity = Visual Similarity × Confidence Weight
 ## Example Output
 
 389910 vs 712099 | visual=0.588 | confidence_weight=0.3 | risk_score=0.176
+
 389910 vs 712104 | visual=0.421 | confidence_weight=0.3 | risk_score=0.126
+
 712099 vs 712104 | visual=0.553 | confidence_weight=0.3 | risk_score=0.166
 
 
